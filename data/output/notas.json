@@ -1,0 +1,118 @@
+[
+    {
+        "numero_nota": "10000",
+        "cnpj": "12.345.678/0001-00",
+        "data_emissao": "01/01/2000",
+        "valor_total": "1000.00",
+        "produtos": [
+            {
+                "cod_prod": "10001",
+                "descricao": "Switch 5 portas 100 1000 Mbps",
+                "quant": "1",
+                "valor_unit": "150.00",
+                "valor_total": "150.00"
+            },
+            {
+                "cod_prod": "10202",
+                "descricao": "Teclado mecânico sem fio",
+                "quant": "1",
+                "valor_unit": "100.00",
+                "valor_total": "100.00"
+            },
+            {
+                "cod_prod": "20202",
+                "descricao": "Monitor 27 polegadas 180 hertz",
+                "quant": "1",
+                "valor_unit": "750.00",
+                "valor_total": "750.00"
+            }
+        ]
+    },
+    {
+        "numero_nota": "10001",
+        "cnpj": "12.345.678/0001-00",
+        "data_emissao": "01/01/2000",
+        "valor_total": "550.00",
+        "produtos": [
+            {
+                "cod_prod": "10001",
+                "descricao": "Mouse sem fio",
+                "quant": "1",
+                "valor_unit": "150.00",
+                "valor_total": "150.00"
+            },
+            {
+                "cod_prod": "10202",
+                "descricao": "Fone JBL Bluetooth",
+                "quant": "1",
+                "valor_unit": "250.00",
+                "valor_total": "250.00"
+            },
+            {
+                "cod_prod": "20202",
+                "descricao": "Caixa de som Redragon",
+                "quant": "1",
+                "valor_unit": "150.00",
+                "valor_total": "150.00"
+            }
+        ]
+    },
+    {
+        "numero_nota": "10010",
+        "cnpj": "12.345.678/0001-00",
+        "data_emissao": "01/01/2000",
+        "valor_total": "300.00",
+        "produtos": [
+            {
+                "cod_prod": "20020",
+                "descricao": "Carregador Sansung bivolt",
+                "quant": "1",
+                "valor_unit": "215.00",
+                "valor_total": "215.00"
+            },
+            {
+                "cod_prod": "330033",
+                "descricao": "Filtro de linha DPS",
+                "quant": "1",
+                "valor_unit": "85.00",
+                "valor_total": "85.00"
+            }
+        ]
+    },
+    {
+        "numero_nota": "10035",
+        "cnpj": "12.345.678/0001-00",
+        "data_emissao": "01/01/2000",
+        "valor_total": "615.00",
+        "produtos": [
+            {
+                "cod_prod": "11522",
+                "descricao": "Luminária abajur de mesa",
+                "quant": "1",
+                "valor_unit": "155.00",
+                "valor_total": "155.00"
+            },
+            {
+                "cod_prod": "330033",
+                "descricao": "Filtro de linha DPS",
+                "quant": "1",
+                "valor_unit": "85.00",
+                "valor_total": "85.00"
+            },
+            {
+                "cod_prod": "332200",
+                "descricao": "Spot Led controle remoto",
+                "quant": "1",
+                "valor_unit": "215.00",
+                "valor_total": "215.00"
+            },
+            {
+                "cod_prod": "651100",
+                "descricao": "Ventilador de coluna",
+                "quant": "1",
+                "valor_unit": "160.00",
+                "valor_total": "160.00"
+            }
+        ]
+    }
+]

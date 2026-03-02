@@ -1,0 +1,86 @@
+20:34:10 - INFO - -----------------------------------------------
+20:34:10 - INFO - Início da automação
+20:34:10 - INFO - Obtendo data atual (utils_datas.py)
+20:34:10 - INFO - Etapa realizada com sucesso!
+20:34:10 - INFO - Extraindo informações dos PDFs (processador.py)
+20:34:10 - INFO - Processando arquivo: notaFiscal1.pdf
+20:34:10 - INFO - Processando arquivo: notaFiscal2.pdf
+20:34:10 - INFO - Processando arquivo: notaFiscal3.pdf
+20:34:11 - INFO - Processando arquivo: notaFiscal4.pdf
+20:34:11 - INFO - Etapa realizada com sucesso!
+20:34:11 - INFO - Gerando JSON (exportador.py)
+20:34:11 - INFO - Etapa realizada com sucesso!
+20:34:11 - INFO - Gerando Excel (excel_writer.py)
+20:34:11 - INFO - Excel gerado com sucesso!
+20:34:11 - INFO - Automação finalizada com sucesso!
+20:34:51 - INFO - -----------------------------------------------
+20:34:51 - INFO - Início da automação
+20:34:51 - INFO - Obtendo data atual (utils_datas.py)
+20:34:51 - INFO - Etapa realizada com sucesso!
+20:34:51 - WARNING - Pasta do dia não encontrada.
+17:40:48 - INFO - -----------------------------------------------
+17:40:48 - INFO - Início da automação
+17:40:48 - INFO - Obtendo data atual (utils_datas.py)
+17:40:48 - INFO - Etapa realizada com sucesso!
+17:40:48 - INFO - Extraindo informações dos PDFs (processador.py)
+17:40:48 - INFO - Processando arquivo: notaFiscal1.pdf
+17:40:48 - INFO - Processando arquivo: notaFiscal2.pdf
+17:40:49 - INFO - Processando arquivo: notaFiscal3.pdf
+17:40:49 - INFO - Processando arquivo: notaFiscal4.pdf
+17:40:49 - INFO - Etapa realizada com sucesso!
+17:40:49 - INFO - Gerando JSON (exportador.py)
+17:40:49 - INFO - Etapa realizada com sucesso!
+17:40:49 - INFO - Gerando Excel (excel_writer.py)
+17:40:50 - INFO - Excel gerado com sucesso!
+17:40:50 - INFO - Automação finalizada com sucesso!
+17:41:12 - INFO - -----------------------------------------------
+17:41:12 - INFO - Início da automação
+17:41:12 - INFO - Obtendo data atual (utils_datas.py)
+17:41:12 - INFO - Etapa realizada com sucesso!
+17:41:12 - WARNING - Pasta do dia não encontrada: {caminho_pdfs}
+17:41:41 - INFO - -----------------------------------------------
+17:41:41 - INFO - Início da automação
+17:41:41 - INFO - Obtendo data atual (utils_datas.py)
+17:41:41 - INFO - Etapa realizada com sucesso!
+17:41:41 - WARNING - Pasta do dia não encontrada: D:\Python\automacao_notas_fiscais\data\input\Março\dia02
+20:56:27 - INFO - -----------------------------------------------
+20:56:28 - INFO - Início da automação
+20:56:28 - INFO - Obtendo data atual (utils_datas.py)
+20:56:28 - INFO - Etapa realizada com sucesso!
+20:56:28 - WARNING - Pasta do dia não encontrada: /app/data/input/Março/dia02
+20:57:28 - INFO - -----------------------------------------------
+20:57:28 - INFO - Início da automação
+20:57:28 - INFO - Obtendo data atual (utils_datas.py)
+20:57:28 - INFO - Etapa realizada com sucesso!
+20:57:28 - WARNING - Pasta do dia não encontrada: /app/data/input/Março/dia02
+20:57:28 - INFO - Automação encerrada sem processamento de arquivos.
+20:58:03 - INFO - -----------------------------------------------
+20:58:03 - INFO - Início da automação
+20:58:03 - INFO - Obtendo data atual (utils_datas.py)
+20:58:03 - INFO - Etapa realizada com sucesso!
+20:58:03 - INFO - Extraindo informações dos PDFs (processador.py)
+20:58:03 - INFO - Processando arquivo: notaFiscal1.pdf
+20:58:04 - INFO - Processando arquivo: notaFiscal2.pdf
+20:58:04 - INFO - Processando arquivo: notaFiscal3.pdf
+20:58:05 - INFO - Processando arquivo: notaFiscal4.pdf
+20:58:06 - INFO - Etapa realizada com sucesso!
+20:58:06 - INFO - Gerando JSON (exportador.py)
+20:58:06 - INFO - Etapa realizada com sucesso!
+20:58:06 - INFO - Gerando Excel (excel_writer.py)
+20:58:06 - INFO - Excel gerado com sucesso!
+20:58:06 - INFO - Automação finalizada com sucesso!
+21:01:10 - INFO - -----------------------------------------------
+21:01:10 - INFO - Início da automação
+21:01:10 - INFO - Obtendo data atual (utils_datas.py)
+21:01:10 - INFO - Etapa realizada com sucesso!
+21:01:10 - INFO - Extraindo informações dos PDFs (processador.py)
+21:01:10 - INFO - Processando arquivo: notaFiscal1.pdf
+21:01:10 - INFO - Processando arquivo: notaFiscal2.pdf
+21:01:11 - INFO - Processando arquivo: notaFiscal3.pdf
+21:01:11 - INFO - Processando arquivo: notaFiscal4.pdf
+21:01:11 - INFO - Etapa realizada com sucesso!
+21:01:11 - INFO - Gerando JSON (exportador.py)
+21:01:11 - INFO - Etapa realizada com sucesso!
+21:01:11 - INFO - Gerando Excel (excel_writer.py)
+21:01:11 - INFO - Excel gerado com sucesso!
+21:01:11 - INFO - Automação finalizada com sucesso!
