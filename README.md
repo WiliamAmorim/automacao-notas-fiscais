@@ -81,7 +81,7 @@ A imagem executa por padrão o modo CLI.
 🐳 Imagem no Docker Hub
 ```
 Imagem disponível em:
-docker pull wiliamam/automacao-notas
+docker pull wiliamamorim/automacao-notas
 Execução:
 docker run --rm -v "$(pwd)/data:/app/data" wiliamamorim/automacao-notas
 ```
